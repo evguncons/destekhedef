@@ -70,6 +70,9 @@ header[data-testid="stHeader"], footer, #MainMenu, .stDeployButton { display:non
 body, [data-testid="stMain"] { overflow:hidden; margin:0; }
 .block-container { padding:0!important; margin:0!important; max-width:100%!important; }
 iframe[title$=".hedef_panel"] { position:fixed; inset:0; width:100vw; height:100dvh!important; border:0; z-index:999999; }
+/* Streamlit, arka uç yanıtı beklerken paneli soluklaştırır (data-stale); panel kendi yükleme göstergesini kullandığı için kapatılır. */
+[data-stale="true"] { opacity:1!important; transition:none!important; }
+[data-testid="stStatusWidget"] { display:none!important; }
 </style>
 ''')
 html = ROOT / "index.html"
