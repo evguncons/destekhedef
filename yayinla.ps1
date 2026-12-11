@@ -11,6 +11,7 @@ param(
   [string]$ScriptId = ""
 )
 $ErrorActionPreference = 'Stop'
+try { [Console]::OutputEncoding = [Text.Encoding]::UTF8 } catch {}
 $Root = $PSScriptRoot
 $GasDir = Join-Path $Root 'apps-script'
 # Panelin kullandığı canlı dağıtım. Aynı kimlik güncellenir, böylece /exec adresi değişmez.
