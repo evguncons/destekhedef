@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.streamlit/secrets.toml
+.clasprc.json
+# Depo herkese açık: Apps Script kaynağı ayrıca karar verilene kadar GitHub dışında kalır
+apps-script/
